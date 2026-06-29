@@ -1,0 +1,7 @@
+6) Thread Pool bu oldindan yaratilgan threadlar to‘plami
+Tasklar shu threadlarda bajariladi
+Har safar yangi thread yaratish o‘rniga resurs tejaladi
+
+7) Thread-safe collectionlar bir nechta thread bir vaqtda ishlaganda xato bermaydi
+ ConcurrentHashMap, CopyOnWriteArrayList, BlockingQueue, Collections.synchronizedList
+ Thread-safe nima uchun kerak -> Race condition oldini olish uchun ishlatiladi, ya’ni parallel ishlashda data buzilmasligi uchun
